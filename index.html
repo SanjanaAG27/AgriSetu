@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgriSetu – Connecting Farmers and Buyers</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ================= NAVIGATION BAR ================= -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo" aria-label="AgriSetu Home">
+        <span class="logo-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+          </svg>
+        </span>
+        <span class="logo-text">Agri<span>Setu</span></span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link" data-i18n="navHome">Home</a>
+        <a href="#explore" class="nav-link" data-i18n="navExplore">Explore</a>
+        <a href="#marketplace" class="nav-link" data-i18n="navMarketplace">Marketplace</a>
+        <a href="#register" class="nav-link" data-i18n="navRegister">Register</a>
+        <a href="#dashboard" class="nav-link" data-i18n="navDashboard">Dashboard</a>
+        <a href="#contact" class="nav-link" data-i18n="navContact">Contact</a>
+
+        <div class="lang-pill" role="group" aria-label="Language switcher">
+          <button type="button" id="navLangEn" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" id="navLangKn" class="lang-btn" data-lang="kn">ಕನ್ನಡ</button>
+        </div>
+
+        <a href="#farmer" class="btn btn-small btn-primary nav-cta" data-i18n="navListCrop">List a Crop</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO / HOMEPAGE ================= -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge" data-i18n="heroBadge">🌾 Direct Farm-to-Buyer Marketplace</span>
+          <h1>AgriSetu</h1>
+          <p class="tagline" data-i18n="heroTagline">From Farmers to Buyers, Together.</p>
+          <p class="hero-description" data-i18n="heroDescription">
+            A transparent digital bridge connecting farmers and buyers directly—featuring
+            live bidding, farmer rewards, AI crop guidance, and English/Kannada support.
+          </p>
+          <div class="hero-actions">
+            <a href="#explore" class="btn btn-primary" data-i18n="heroExploreBtn">Explore AgriSetu</a>
+            <a href="#register" class="btn btn-accent" data-i18n="heroRegisterBtn">Farmer Registration</a>
+            <a href="#marketplace" class="btn btn-outline" data-i18n="heroMarketBtn">Product Marketplace</a>
+          </div>
+        </div>
+
+        <!-- Live Demo Stats Card -->
+        <div class="hero-card">
+          <h2 data-i18n="snapshotTitle">Live Marketplace Snapshot</h2>
+          <p class="hero-card-sub" data-i18n="snapshotSub">Updated instantly as you add crops or place bids</p>
+          <div class="stats-grid">
+            <div class="stat-box">
+              <span class="stat-number" id="totalListings">0</span>
+              <span class="stat-label" data-i18n="statCrops">Active Crops</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-number" id="totalBids">0</span>
+              <span class="stat-label" data-i18n="statBids">Sample Bids</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-number">0%</span>
+              <span class="stat-label" data-i18n="statFee">Middleman Fee</span>
+            </div>
+          </div>
+          <div class="hero-highlight">
+            <span class="dot"></span>
+            <span data-i18n="snapshotNote">Prototype running locally with sample data &amp; localStorage</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPLORE AGRISETU (9 FEATURE CARDS) ================= -->
+    <section id="explore" class="section explore-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="exploreTag">All-In-One Agricultural Hub</span>
+          <h2 data-i18n="exploreTitle">Explore AgriSetu</h2>
+          <p data-i18n="exploreSubtitle">
+            Click any feature card below to jump directly to its working tool.
+          </p>
+        </div>
+
+        <div class="explore-grid">
+          <!-- 1. Farmer Registration -->
+          <a href="#register" class="feature-card" data-target="register">
+            <div class="feature-icon icon-green" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M19 8v6"/>
+                <path d="M22 11h-6"/>
+              </svg>
+            </div>
+            <div class="feature-body">
+              <h3 data-i18n="card1Title">Farmer Registration</h3>
+              <p data-i18n="card1Desc">Create your village profile, save it locally, and unlock your dashboard.</p>
+            </div>
+            <span class="feature-link" data-i18n="openFeature">Open Feature →</span>
+          </a>
+
+          <!-- 2. Farmer Dashboard -->
+          <a href="#dashboard" class="feature-card" data-target="dashboard">
+            <div class="feature-icon icon-earth" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="9" rx="1"/>
+                <rect x="14" y="3" width="7" height="5" rx="1"/>
+                <rect x="14" y="12" width="7" height="9" rx="1"/>
+                <rect x="3" y="16" width="7" height="5" rx="1"/>
+              </svg>
+            </div>
+            <div class="feature-body">
+              <h3 data-i18n="card2Title">Farmer Dashboard</h3>
+              <p data-i18n="card2Desc">Track crops listed, bids received, best offers, simulated earnings &amp; points.</p>
+            </div>
+            <span class="feature-link" data-i18n="openFeature">Open Feature →</span>
+          </a>
+
+          <!-- 3. Buyer Registration -->
+          <a href="#buyer-register" class="feature-card" data-target="buyer-register">
+            <div class="feature-icon icon-green" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+                <path d="M3 6h18"/>
+                <path d="M16 10a4 4 0 0 1-8 0"/>
+              </svg>
+            </div>
+            <div class="feature-body">
+              <h3 data-i18n="card3Title">Buyer Registration</h3>
+              <p data-i18n="card3Desc">Register as a verified buyer to browse crops and place identified bids.</p>
+            </div>
+            <span class="feature-link" data-i18n="openFeature">Open Feature →</span>
+          </a>
+
+          <!-- 4. Product Marketplace -->
+          <a href="#marketplace" class="feature-card" data-target="marketplace">
+            <div class="feature-icon icon-amber" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m3 9 2.45-4.9A2 2 0 0 1 7.24 3h9.52a2 2 0 0 1 1.8 1.1L21 9"/>
+                <path d="M3 9h18v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9Z"/>
+                <path d="M9 21V9"/>
+                <path d="M15 21V9"/>
+              </svg>
+            </div>
+            <div class="feature-body">
+              <h3 data-i18n="card4Title">Product Marketplace</h3>
+              <p data-i18n="card4Desc">Search fresh farm produce with quantities, locations, and live prices.</p>
+            </div>
+            <span class="feature-link" data-i18n="openFeature">Open Feature →</span>
+          </a>
+
+          <!-- 5. Live Bidding -->
+          <a href="#bidding" class="feature-card" data-target="bidding">
+            <div class="feature-icon icon-amber" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m14.5 12.5-8 8a2.119 2.119 0 1 1-3-3l8-8"/>
+                <path d="m16 16 6-6"/>
+                <path d="m8 8 6-6"/>
+                <path d="m9 7 8 8"/>
+                <path d="m21 11-8-8"/>
+              </svg>
+            </div>
+            <div class="feature-body">
+              <h3 data-i18n="card5Title">Live Bidding</h3>
+              <p data-i18n="card5Desc">List crops as a farmer or place real-time sample bids as a buyer.</p>
+            </div>
+            <span class="feature-link" data-i18n="openFeature">Open Feature →</span>
+          </a>
+
+          <!-- 6. AI Assistant -->
+          <a href="#ai-assistant" class="feature-card" data-target="ai-assistant">
+            <div class="feature-icon icon-green" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 8V4H8"/>
+                <rect width="16" height="12" x="4" y="8" rx="2"/>
+                <path d="M2 14h2"/>
+                <path d="M20 14h2"/>
+                <path d="M15 13v2"/>
+                <path d="M9 13v2"/>
+              </svg>
+            </div>
+            <div class="feature-body">
+              <h3 data-i18n="card6Title">AI Assistant</h3>
+              <p data-i18n="card6Desc">Ask our demo AI about crop pricing, bidding tips, and your live stats.</p>
+            </div>
+            <span class="feature-link" data-i18n="openFeature">Open Feature →</span>
+          </a>
+
+          <!-- 7. Farmer Rewards -->
+          <a href="#rewards" class="feature-card" data-target="rewards">
+            <div class="feature-icon icon-earth" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6"/>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>
+              </svg>
+            </div>
+            <div class="feature-body">
+              <h3 data-i18n="card7Title">Farmer Rewards</h3>
+              <p data-i18n="card7Desc">Earn reward points for registering, listing crops, and accepting bids.</p>
+            </div>
+            <span class="feature-link" data-i18n="openFeature">Open Feature →</span>
+          </a>
+
+          <!-- 8. Market Insights -->
+          <a href="#market-insights" class="feature-card" data-target="market-insights">
+            <div class="feature-icon icon-amber" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3v18h18"/>
+                <path d="m19 9-5 5-4-4-3 3"/>
+              </svg>
+            </div>
+            <div class="feature-body">
+              <h3 data-i18n="card8Title">Market Insights</h3>
+              <p data-i18n="card8Desc">Compare sample mandi trends with live AgriSetu bid rates across crops.</p>
+            </div>
+            <span class="feature-link" data-i18n="openFeature">Open Feature →</span>
+          </a>
+
+          <!-- 9. Language Support -->
+          <a href="#language-support" class="feature-card" data-target="language-support">
+            <div class="feature-icon icon-green" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m5 8 6 6"/>
+                <path d="m4 14 6-6 2-3"/>
+                <path d="M2 5h12"/>
+                <path d="M7 2h1"/>
+                <path d="m22 22-5-10-5 10"/>
+                <path d="M14 18h6"/>
+              </svg>
+            </div>
+            <div class="feature-body">
+              <h3 data-i18n="card9Title">Language Support</h3>
+              <p data-i18n="card9Desc">Switch seamlessly between English and ಕನ್ನಡ (Kannada) anytime.</p>
+            </div>
+            <span class="feature-link" data-i18n="openFeature">Open Feature →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HOW IT WORKS ================= -->
+    <section id="how-it-works" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="howTag">Simple 3-Step Process</span>
+          <h2 data-i18n="howTitle">How AgriSetu Works</h2>
+          <p data-i18n="howSubtitle">Designed to be effortless for both farmers and buyers.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-number">1</div>
+            <h3 data-i18n="step1Title">Farmers List Crops</h3>
+            <p data-i18n="step1Desc">
+              Enter your crop name, available quantity, farm location, and expected price
+              using our simple farmer form.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-number">2</div>
+            <h3 data-i18n="step2Title">Buyers Browse &amp; Bid</h3>
+            <p data-i18n="step2Desc">
+              Buyers explore verified sample crop listings in the marketplace and place
+              transparent bids with a single click.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-number">3</div>
+            <h3 data-i18n="step3Title">Connect &amp; Trade Fairly</h3>
+            <p data-i18n="step3Desc">
+              Farmers review incoming bids and connect directly with buyers—building trust
+              and better earnings together.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PRODUCT MARKETPLACE SECTION ================= -->
+    <section id="marketplace" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="marketTag">Fresh Harvests</span>
+          <h2 data-i18n="marketTitle">Product Marketplace</h2>
+          <p data-i18n="marketSubtitle">Browse sample listings below or add your own crop in the Live Bidding section.</p>
+        </div>
+
+        <div class="marketplace-toolbar">
+          <input
+            type="text"
+            id="searchInput"
+            class="search-input"
+            placeholder="Search by crop name or location (e.g., Rice, Nashik)..."
+            aria-label="Search crops"
+          />
+          <div class="toolbar-actions">
+            <span id="marketBuyerStatus" class="buyer-chip hidden"></span>
+            <a href="#farmer" class="btn btn-outline btn-small" data-i18n="addCropBtn">+ Add Your Crop</a>
+          </div>
+        </div>
+
+        <div id="marketplaceGrid" class="marketplace-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= FARMER REGISTRATION SECTION ================= -->
+    <section id="register" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="regTag">Farmer Onboarding</span>
+          <h2 data-i18n="regTitle">Farmer Registration</h2>
+          <p data-i18n="regSubtitle">
+            Create your local AgriSetu farmer profile to unlock your personal Farmer Dashboard,
+            track bids, and earn reward points.
+          </p>
+        </div>
+
+        <div class="registration-layout">
+          <div class="panel">
+            <h3>Register Your Farm Profile</h3>
+            <p class="panel-subtitle">
+              All fields are validated and saved locally in your browser for this prototype.
+            </p>
+
+            <form id="registrationForm" class="form-stack" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="farmerName">Farmer Name</label>
+                  <input
+                    type="text"
+                    id="farmerName"
+                    name="farmerName"
+                    placeholder="e.g., Ramesh Kumar"
+                    required
+                  />
+                  <span class="field-error" id="errorFarmerName"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="farmerMobile">Mobile Number (10 digits)</label>
+                  <input
+                    type="tel"
+                    id="farmerMobile"
+                    name="farmerMobile"
+                    placeholder="e.g., 9876543210"
+                    maxlength="10"
+                    required
+                  />
+                  <span class="field-error" id="errorFarmerMobile"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="farmerVillage">Village</label>
+                  <input
+                    type="text"
+                    id="farmerVillage"
+                    name="farmerVillage"
+                    placeholder="e.g., Shirur"
+                    required
+                  />
+                  <span class="field-error" id="errorFarmerVillage"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="farmerDistrict">District</label>
+                  <input
+                    type="text"
+                    id="farmerDistrict"
+                    name="farmerDistrict"
+                    placeholder="e.g., Pune"
+                    required
+                  />
+                  <span class="field-error" id="errorFarmerDistrict"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="farmerState">State</label>
+                <input
+                  type="text"
+                  id="farmerState"
+                  name="farmerState"
+                  list="indianStates"
+                  placeholder="e.g., Karnataka"
+                  required
+                />
+                <datalist id="indianStates">
+                  <option value="Andhra Pradesh"></option>
+                  <option value="Bihar"></option>
+                  <option value="Gujarat"></option>
+                  <option value="Haryana"></option>
+                  <option value="Karnataka"></option>
+                  <option value="Kerala"></option>
+                  <option value="Madhya Pradesh"></option>
+                  <option value="Maharashtra"></option>
+                  <option value="Punjab"></option>
+                  <option value="Rajasthan"></option>
+                  <option value="Tamil Nadu"></option>
+                  <option value="Telangana"></option>
+                  <option value="Uttar Pradesh"></option>
+                  <option value="West Bengal"></option>
+                </datalist>
+                <span class="field-error" id="errorFarmerState"></span>
+              </div>
+
+              <button type="submit" id="registerSubmitBtn" class="btn btn-primary btn-full">
+                Save Farmer Profile &amp; Register
+              </button>
+
+              <p id="registrationFeedback" class="feedback-message" aria-live="polite"></p>
+            </form>
+
+            <div id="registrationSuccessBox" class="registration-success-box hidden">
+              <div class="success-box-text">
+                <strong id="registrationSuccessTitle">Registration Complete!</strong>
+                <p id="registrationSuccessDetail">Your farmer profile is saved locally.</p>
+              </div>
+              <button type="button" id="openDashboardBtn" class="btn btn-accent">
+                Open Farmer Dashboard →
+              </button>
+            </div>
+          </div>
+
+          <aside class="panel registration-info-panel">
+            <span class="section-tag">Why Register?</span>
+            <h3>Your Connected Farmer Hub</h3>
+            <p class="panel-subtitle">
+              Once registered, your profile connects directly to your dashboard, rewards, and new crop listings.
+            </p>
+            <ul class="benefits-list">
+              <li>
+                <strong>Auto-Linked Listings</strong>
+                <span>New crops automatically show your registered name and location.</span>
+              </li>
+              <li>
+                <strong>Live Bid Tracking</strong>
+                <span>See total bids, highest price per kg, and best available offer at a glance.</span>
+              </li>
+              <li>
+                <strong>Simulated Earnings</strong>
+                <span>Accept bids in one click to calculate simulated deal earnings.</span>
+              </li>
+              <li>
+                <strong>Farmer Reward Points</strong>
+                <span>Earn +50 pts on registration, +25 pts per crop, +10 pts per bid, and +40 pts per accepted offer.</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FARMER DASHBOARD SECTION ================= -->
+    <section id="dashboard" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="dashTag">Connected Insights</span>
+          <h2 data-i18n="dashTitle">Farmer Dashboard</h2>
+          <p data-i18n="dashSubtitle">
+            Live overview of your listed crops, incoming bids, best offers, simulated earnings,
+            and reward points.
+          </p>
+        </div>
+
+        <div id="dashboardGate" class="panel dashboard-gate">
+          <h3>Register to Unlock Your Farmer Dashboard</h3>
+          <p>
+            Please complete the Farmer Registration form first so we can personalize your
+            dashboard, track your reward points, and connect your crops.
+          </p>
+          <a href="#register" id="goToRegisterBtn" class="btn btn-primary">
+            Register as a Farmer
+          </a>
+        </div>
+
+        <div id="dashboardContent" class="dashboard-content hidden">
+          <div class="dashboard-profile-bar">
+            <div class="profile-summary">
+              <div class="profile-avatar" id="dashAvatar" aria-hidden="true">F</div>
+              <div>
+                <h3 id="dashFarmerName">Farmer Name</h3>
+                <p id="dashFarmerLocation" class="profile-meta">
+                  Village, District, State • Mobile: 0000000000
+                </p>
+              </div>
+            </div>
+
+            <div class="profile-actions">
+              <button type="button" id="editProfileBtn" class="btn btn-outline btn-small">
+                Edit Profile
+              </button>
+              <a href="#farmer" class="btn btn-primary btn-small">+ List a Crop</a>
+              <a href="#rewards" class="btn btn-accent btn-small">View Rewards</a>
+              <button type="button" id="resetDemoBtn" class="btn btn-ghost btn-small">
+                Reset Demo
+              </button>
+            </div>
+          </div>
+
+          <div class="dashboard-stats-grid">
+            <article class="dash-stat-card">
+              <span class="dash-stat-label">Total Crops Listed</span>
+              <strong class="dash-stat-value" id="dashTotalCrops">0</strong>
+              <span class="dash-stat-sub" id="dashCropsSub">0 by you • 0 sample</span>
+            </article>
+
+            <article class="dash-stat-card">
+              <span class="dash-stat-label">Total Bids Received</span>
+              <strong class="dash-stat-value" id="dashTotalBids">0</strong>
+              <span class="dash-stat-sub">Live marketplace &amp; buyer bids</span>
+            </article>
+
+            <article class="dash-stat-card">
+              <span class="dash-stat-label">Highest Bid Received</span>
+              <strong class="dash-stat-value" id="dashHighestBid">₹0/kg</strong>
+              <span class="dash-stat-sub" id="dashHighestBidCrop">Waiting for bids</span>
+            </article>
+
+            <article class="dash-stat-card dash-stat-highlight">
+              <span class="dash-stat-label">Best Available Offer</span>
+              <strong class="dash-stat-value" id="dashBestOffer">₹0</strong>
+              <span class="dash-stat-sub" id="dashBestOfferSub">No open offers</span>
+            </article>
+
+            <article class="dash-stat-card">
+              <span class="dash-stat-label">Simulated Earnings</span>
+              <strong class="dash-stat-value" id="dashEarnings">₹0</strong>
+              <span class="dash-stat-sub" id="dashAcceptedCount">0 accepted bids</span>
+            </article>
+
+            <article class="dash-stat-card dash-stat-points">
+              <span class="dash-stat-label">Farmer Reward Points</span>
+              <strong class="dash-stat-value" id="dashPoints">0 pts</strong>
+              <span class="dash-stat-sub" id="dashPointsTier">Starter Farmer</span>
+            </article>
+          </div>
+
+          <div class="dashboard-main-grid">
+            <div class="panel">
+              <div class="dash-panel-header">
+                <div>
+                  <h3>Incoming Bids &amp; Offers</h3>
+                  <p class="panel-subtitle">
+                    Accept a bid below to add its value to your simulated earnings and earn +40 pts.
+                  </p>
+                </div>
+                <button type="button" id="acceptBestOfferBtn" class="btn btn-accent btn-small">
+                  Accept Best Offer
+                </button>
+              </div>
+
+              <p id="dashOfferFeedback" class="feedback-message" aria-live="polite"></p>
+
+              <div id="dashOffersList" class="dash-offers-list"></div>
+            </div>
+
+            <div class="panel">
+              <h3>Recent Crop &amp; Bidding Activity</h3>
+              <p class="panel-subtitle">
+                Updates automatically whenever you register, list a crop, receive a bid, or accept an offer.
+              </p>
+              <ul id="dashActivityList" class="activity-list"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BUYER REGISTRATION SECTION ================= -->
+    <section id="buyer-register" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="buyerRegTag">Buyer Onboarding</span>
+          <h2 data-i18n="buyerRegTitle">Buyer Registration</h2>
+          <p data-i18n="buyerRegSubtitle">
+            Register as a buyer so your name and business appear automatically when you browse the
+            Product Marketplace and place Live Bids.
+          </p>
+        </div>
+
+        <div class="registration-layout">
+          <div class="panel">
+            <h3>Create Buyer Profile</h3>
+            <p class="panel-subtitle">
+              Saved locally in your browser and linked directly to Marketplace &amp; Live Bidding.
+            </p>
+
+            <form id="buyerRegForm" class="form-stack" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="buyerName">Buyer Name</label>
+                  <input
+                    type="text"
+                    id="buyerName"
+                    name="buyerName"
+                    placeholder="e.g., Priya Sharma"
+                    required
+                  />
+                  <span class="field-error" id="errorBuyerName"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="buyerBusiness">Business / Store Name</label>
+                  <input
+                    type="text"
+                    id="buyerBusiness"
+                    name="buyerBusiness"
+                    placeholder="e.g., FreshMart Traders"
+                    required
+                  />
+                  <span class="field-error" id="errorBuyerBusiness"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="buyerMobile">Mobile Number (10 digits)</label>
+                  <input
+                    type="tel"
+                    id="buyerMobile"
+                    name="buyerMobile"
+                    placeholder="e.g., 9123456789"
+                    maxlength="10"
+                    required
+                  />
+                  <span class="field-error" id="errorBuyerMobile"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="buyerCity">City / District</label>
+                  <input
+                    type="text"
+                    id="buyerCity"
+                    name="buyerCity"
+                    placeholder="e.g., Bengaluru"
+                    required
+                  />
+                  <span class="field-error" id="errorBuyerCity"></span>
+                </div>
+              </div>
+
+              <button type="submit" id="buyerRegisterBtn" class="btn btn-primary btn-full">
+                Save Buyer Profile
+              </button>
+
+              <p id="buyerRegFeedback" class="feedback-message" aria-live="polite"></p>
+            </form>
+
+            <div id="buyerSuccessBox" class="registration-success-box hidden">
+              <div class="success-box-text">
+                <strong id="buyerSuccessTitle">Buyer Profile Active!</strong>
+                <p id="buyerSuccessDetail">Your buyer profile is linked to bidding.</p>
+              </div>
+              <div class="success-box-actions">
+                <a href="#marketplace" class="btn btn-outline btn-small">Marketplace</a>
+                <a href="#buyer" class="btn btn-accent btn-small">Go to Live Bidding →</a>
+              </div>
+            </div>
+          </div>
+
+          <aside class="panel registration-info-panel">
+            <span class="section-tag">Buyer Benefits</span>
+            <h3>Direct Sourcing Made Simple</h3>
+            <p class="panel-subtitle">
+              Connect directly with registered farmers for fresher produce and transparent pricing.
+            </p>
+            <ul class="benefits-list">
+              <li>
+                <strong>Verified Identity on Bids</strong>
+                <span>Bids you place show your registered name and store in live bid feeds.</span>
+              </li>
+              <li>
+                <strong>Instant Marketplace Sync</strong>
+                <span>Jump between crop search and one-click bidding without losing context.</span>
+              </li>
+              <li>
+                <strong>Live Price Transparency</strong>
+                <span>Compare farmer expected rates with active bids and sample mandi trends.</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LIVE BIDDING & CROP LISTING SECTION ================= -->
+    <section id="bidding" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="biddingTag">Real-Time Prototype</span>
+          <h2 data-i18n="biddingTitle">Live Bidding &amp; Crop Listing</h2>
+          <p data-i18n="biddingSubtitle">
+            Farmers can publish fresh crops on the left, while buyers can place live sample bids on the right.
+          </p>
+        </div>
+
+        <div id="farmer" class="two-col-grid">
+          <!-- FARMER CROP LISTING FORM -->
+          <div class="panel">
+            <span class="section-tag">For Farmers</span>
+            <h2>Add a Crop Listing</h2>
+            <p class="panel-subtitle">
+              Fill in your harvest details below to publish a listing to the marketplace (+25 reward pts).
+            </p>
+
+            <form id="farmerForm" class="form-stack">
+              <div class="form-group">
+                <label for="cropName">Crop Name</label>
+                <input
+                  type="text"
+                  id="cropName"
+                  name="cropName"
+                  placeholder="e.g., Organic Basmati Rice"
+                  required
+                />
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="cropQuantity">Quantity</label>
+                  <input
+                    type="text"
+                    id="cropQuantity"
+                    name="cropQuantity"
+                    placeholder="e.g., 500 kg"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="cropPrice">Expected Price (₹ / kg)</label>
+                  <input
+                    type="number"
+                    id="cropPrice"
+                    name="cropPrice"
+                    placeholder="e.g., 65"
+                    min="1"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="cropLocation">Location</label>
+                <input
+                  type="text"
+                  id="cropLocation"
+                  name="cropLocation"
+                  placeholder="e.g., Karnal, Haryana"
+                  required
+                />
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                Publish Crop Listing
+              </button>
+
+              <p id="farmerFeedback" class="feedback-message" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <!-- BUYER LIVE BIDDING PANEL -->
+          <div id="buyer" class="panel buyer-panel">
+            <span class="section-tag">For Buyers</span>
+            <h2>Place a Sample Bid</h2>
+            <p class="panel-subtitle" id="activeBidderBanner">
+              Pick a crop from the dropdown and click the button below to test placing a live bid.
+            </p>
+
+            <div class="form-stack">
+              <div class="form-group">
+                <label for="buyerCropSelect">Select Crop</label>
+                <select id="buyerCropSelect" aria-label="Select crop to bid on"></select>
+              </div>
+
+              <div class="buyer-preview" id="buyerPreview">
+                Select a crop to see its expected price and current highest bid.
+              </div>
+
+              <button type="button" id="sampleBidBtn" class="btn btn-accent btn-full">
+                Place Sample Bid (+₹2 / kg)
+              </button>
+
+              <p id="buyerFeedback" class="feedback-message" aria-live="polite"></p>
+            </div>
+
+            <div class="recent-bids">
+              <h3>Recent Sample Bids</h3>
+              <ul id="recentBidsList" class="bids-list">
+                <li class="empty-bid">No sample bids placed yet. Try clicking the button above!</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FARMER REWARDS SECTION ================= -->
+    <section id="rewards" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="rewardsTag">Loyalty &amp; Incentives</span>
+          <h2 data-i18n="rewardsTitle">Farmer Rewards</h2>
+          <p data-i18n="rewardsSubtitle">
+            Earn points automatically as you register, list crops, receive bids, and accept offers.
+          </p>
+        </div>
+
+        <div class="rewards-layout">
+          <div class="panel rewards-summary-panel">
+            <div class="rewards-score-row">
+              <div>
+                <span class="dash-stat-label">Total Earned Points</span>
+                <strong class="rewards-big-number" id="rewardsTotalPoints">0 pts</strong>
+                <span class="rewards-tier-badge" id="rewardsTierBadge">Starter Farmer</span>
+              </div>
+              <div class="rewards-available-box">
+                <span class="dash-stat-label">Available to Claim</span>
+                <strong class="rewards-available-num" id="rewardsAvailablePoints">0 pts</strong>
+              </div>
+            </div>
+
+            <div class="progress-wrapper">
+              <div class="progress-labels">
+                <span id="rewardsProgressLabel">0 / 100 pts to Growing Partner</span>
+                <span id="rewardsProgressPercent">0%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" id="rewardsProgressBar"></div>
+              </div>
+            </div>
+
+            <div class="rewards-breakdown" id="rewardsBreakdown"></div>
+          </div>
+
+          <div class="panel">
+            <h3>Claim Sample Farmer Rewards</h3>
+            <p class="panel-subtitle">
+              Redeem your earned points for prototype agricultural perks (saved locally).
+            </p>
+            <p id="rewardsFeedback" class="feedback-message" aria-live="polite"></p>
+            <div id="rewardsCatalog" class="rewards-catalog"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MARKET INSIGHTS SECTION ================= -->
+    <section id="market-insights" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="insightsTag">Sample Demo Analytics</span>
+          <h2 data-i18n="insightsTitle">Market Insights</h2>
+          <p data-i18n="insightsSubtitle">
+            Compare clearly labelled sample mandi reference prices with live AgriSetu bid rates.
+          </p>
+        </div>
+
+        <div class="demo-notice-bar">
+          <strong>Sample / Demo Data Notice:</strong>
+          <span>Mandi average prices and demand labels below are simulated sample benchmarks for hackathon demonstration. AgriSetu Live Bid values update dynamically as bids are placed.</span>
+        </div>
+
+        <div class="insights-toolbar" role="group" aria-label="Filter market insights by category">
+          <button type="button" class="btn btn-small btn-primary insight-filter active" data-category="all">All Crops</button>
+          <button type="button" class="btn btn-small btn-outline insight-filter" data-category="grains">Grains</button>
+          <button type="button" class="btn btn-small btn-outline insight-filter" data-category="produce">Fruits &amp; Veg</button>
+          <button type="button" class="btn btn-small btn-outline insight-filter" data-category="spices">Spices</button>
+        </div>
+
+        <div id="insightsGrid" class="insights-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= AI ASSISTANT SECTION ================= -->
+    <section id="ai-assistant" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="aiTag">Smart Helper (Demo)</span>
+          <h2 data-i18n="aiTitle">AgriSetu AI Assistant</h2>
+          <p data-i18n="aiSubtitle">
+            Ask our offline demo assistant about crop pricing, live marketplace stats, rewards, or bidding.
+          </p>
+        </div>
+
+        <div class="ai-layout">
+          <div class="panel ai-chat-panel">
+            <div class="ai-header-bar">
+              <div>
+                <h3>AgriSetu Demo AI</h3>
+                <span class="ai-status">● Offline Rule-Based Prototype (No Paid API)</span>
+              </div>
+              <button type="button" id="aiClearBtn" class="btn btn-ghost btn-small">Clear Chat</button>
+            </div>
+
+            <div id="aiMessages" class="ai-messages" aria-live="polite"></div>
+
+            <div class="ai-quick-prompts">
+              <button type="button" class="quick-prompt-btn" data-prompt="What is the best price for Basmati Rice?">
+                Basmati Rice price?
+              </button>
+              <button type="button" class="quick-prompt-btn" data-prompt="How are my Farmer Reward Points calculated?">
+                My reward points?
+              </button>
+              <button type="button" class="quick-prompt-btn" data-prompt="Which crop has the best offer right now?">
+                Best offer right now?
+              </button>
+              <button type="button" class="quick-prompt-btn" data-prompt="How does live bidding work?">
+                How bidding works?
+              </button>
+            </div>
+
+            <form id="aiChatForm" class="ai-input-row">
+              <input
+                type="text"
+                id="aiInput"
+                placeholder="Ask a question (e.g., Mango price, my earnings, how to register)..."
+                aria-label="Ask AI Assistant"
+                required
+              />
+              <button type="submit" class="btn btn-primary">Ask AI</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LANGUAGE SUPPORT SECTION ================= -->
+    <section id="language-support" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="langTag">Bilingual Accessibility</span>
+          <h2 data-i18n="langTitle">Language Support</h2>
+          <p data-i18n="langSubtitle">
+            Choose English or Kannada (ಕನ್ನಡ) below—your selection updates the interface and stays saved locally.
+          </p>
+        </div>
+
+        <div class="language-cards-grid">
+          <button type="button" id="selectLangEnBtn" class="lang-choice-card active">
+            <span class="lang-script">Aa</span>
+            <div>
+              <strong>English</strong>
+              <span>Default interface language across all AgriSetu sections.</span>
+            </div>
+            <span class="lang-status-tag" id="statusEnTag">Active</span>
+          </button>
+
+          <button type="button" id="selectLangKnBtn" class="lang-choice-card">
+            <span class="lang-script">ಅ</span>
+            <div>
+              <strong>ಕನ್ನಡ (Kannada)</strong>
+              <span>ರೈತರು ಮತ್ತು ಖರೀದಿದಾರರಿಗಾಗಿ ಕನ್ನಡ ಭಾಷಾ ಬೆಂಬಲ.</span>
+            </div>
+            <span class="lang-status-tag" id="statusKnTag">Select</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-card">
+        <div class="contact-info">
+          <span class="section-tag" data-i18n="contactTag">Get In Touch</span>
+          <h2 data-i18n="contactTitle">Contact AgriSetu</h2>
+          <p data-i18n="contactSubtitle">
+            Have questions, feedback, or want to collaborate on connecting local farmers
+            with buyers? Reach out to our hackathon team.
+          </p>
+          <ul class="contact-details">
+            <li><strong>Email:</strong> hello@agrisetu.example</li>
+            <li><strong>Helpline:</strong> +91 98765 43210</li>
+            <li><strong>Location:</strong> AgriTech Innovation Hub, India</li>
+          </ul>
+        </div>
+
+        <form id="contactForm" class="form-stack contact-form">
+          <div class="form-group">
+            <label for="contactName">Your Name</label>
+            <input type="text" id="contactName" placeholder="Enter your name" required />
+          </div>
+          <div class="form-group">
+            <label for="contactMessage">Message</label>
+            <textarea
+              id="contactMessage"
+              rows="3"
+              placeholder="Write a short message..."
+              required
+            ></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p id="contactFeedback" class="feedback-message" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p><strong>AgriSetu</strong> — <span data-i18n="heroTagline">From Farmers to Buyers, Together.</span></p>
+      <p class="footer-note">Built as a beginner-friendly 24-hour hackathon prototype.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
